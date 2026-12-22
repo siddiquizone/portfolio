@@ -1,0 +1,255 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(15,19,27);
+    color: white;
+    padding: 15px 30px;
+}
+.content span{color:rgb(44, 146, 248)}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+:hover.links {
+    color: aqua;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.button button {
+    border-radius: 25px;
+    border: none;
+    background-color: rgb(44, 146, 248);
+    color: aliceblue;
+    padding: 10px;
+}
+
+.banner {
+    background-image: linear-gradient(to right, rgb(15, 19, 27), rgb(16, 33, 43));
+   
+    display: flex;
+    justify-content: space-between;
+}
+
+.content {
+    width: 40%;
+    height: auto;
+    margin-top: 45px;
+    margin-left: 70px;
+}
+
+.content h1 {
+    font-size: xx-large;
+    color: aliceblue;
+    margin-bottom: 25px;
+}
+
+.content p {
+    margin-bottom: 100px;
+    color: darkgrey;
+}
+
+.img {
+    margin-right: 70px;
+    margin-top:2%
+}
+
+.count {
+    display: flex;
+    justify-content: space-evenly;
+   background:linear-gradient(to right,#10202d,#101a26,#0f131b);
+    color: aliceblue;
+    align-items: center;
+    height: 100px;
+   
+}
+
+.figma {
+   background-color: rgb(16, 33, 43);
+    color: aliceblue;
+    text-align: center;
+    
+}
+.figma p{
+    padding: 10px;
+}
+.figma span{color:rgb(44, 146, 248)}
+.center {
+    text-align: center;
+   
+}
+
+.leftright {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 70px;
+    padding-right: 70px;
+    gap: 25px;
+    text-align: start;
+}
+
+
+
+.leftside {
+    width: 50%;
+
+    padding-left: 20px;
+}
+
+.rightside {
+    width: 50%;
+   
+    padding-left: 20px;
+    
+
+}
+
+.words1 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.skillitem1 {
+    height: 8px;
+    width: 100%;
+    border-radius: 10px;
+    background-color:rgb(47, 44, 44)
+}
+
+.item1 {
+    height: 8px;
+    width: 90%;
+    border-radius: 10px;
+    background-color:rgb(44, 146, 248)
+}
+.words2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.skillitem2 {
+    height: 8px;
+    width: 100%;
+    border-radius: 10px;
+    background-color:rgb(47, 44, 44)
+}
+
+.item2 {
+    height: 8px;
+    width: 80%;
+    border-radius: 10px;
+     background-color:rgb(44, 146, 248)
+}
+.words3 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.skillitem3 {
+    height: 8px;
+    width: 100%;
+    border-radius: 10px;
+    background-color:rgb(47, 44, 44)
+}
+
+.item3 {
+    height: 8px;
+    width: 75%;
+    border-radius: 10px;
+     background-color:rgb(44, 146, 248)
+}
+.words4 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.skillitem4 {
+    height: 8px;
+    width: 100%;
+    border-radius: 10px;
+    background-color:rgb(47, 44, 44)
+}
+
+.item4 {
+    height: 8px;
+    width: 88%;
+    border-radius: 10px;
+     background-color:rgb(44, 146, 248)
+}
+.words5 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.skillitem5 {
+    height: 8px;
+    width: 100%;
+    border-radius: 10px;
+    background-color:rgb(47, 44, 44)
+}
+
+.item5 {
+    height: 8px;
+    width: 92%;
+    border-radius: 10px;
+     background-color:rgb(44, 146, 248)
+}
+.words6 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.skillitem6 {
+    height: 8px;
+    width: 100%;
+    border-radius: 10px;
+    background-color:rgb(47, 44, 44)
+}
+
+.item6 {
+    height: 8px;
+    width: 65%;
+    border-radius: 10px;
+     background-color:rgb(44, 146, 248)
+}
+
+.footer{display: flex;
+background-color: rgb(16, 33, 43);
+color: white;
+
+}
+.leftdiv{padding: 20px;
+width: 33.3%;}
+.centerdiv{
+    width: 33.3%;
+}
+.rightdiv{
+    width: 33.3%;
+}
+.div12{display: flex;
+gap: 20px;}
+.rightdiv button{background-color:rgb(44, 146, 248);
+border-radius: 20px;
+border: none;
+color: white;
+padding: 10px;}
+.footerlast{
+    display: flex;
+color: white;
+background-color: rgb(16, 33, 43);;
+justify-content: space-around;
+padding: 25px;}
+
+
