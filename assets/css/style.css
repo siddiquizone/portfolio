@@ -253,3 +253,6 @@ justify-content: space-around;
 padding: 25px;}
 
 
+.navbar{
+    display: none;
+}

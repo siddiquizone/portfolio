@@ -1,0 +1,40 @@
+@media( (min-width:300px ) and (max-width: 786px) ){
+    .navbar{
+        display: block;
+    }
+    .container{
+        display: none;
+    }
+
+    .brand{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        
+    }
+    .navbar-nav{
+        display: none;
+    }
+
+    .navbar:hover .navbar-nav{
+        display: block;
+
+    }
+     .navbar .navbar-nav .navbar-link {
+        text-align: center;
+        padding: 20px 0;
+        border: 1px solid #ddd;
+        
+     }
+
+     .navbar .navbar-nav .navbar-link .navbar-item{
+        text-decoration: none;
+        font-size: 1.5rem;
+        color: black;
+        font-weight: 600;
+     }
+     .navbar .navbar-nav .navbar-link .navbar-item:hover{
+      color: yellow; 
+      border-bottom: 2px solid blue;
+    }
+}
